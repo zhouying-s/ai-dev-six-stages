@@ -94,7 +94,14 @@ curl -L -o ai-dev-six-stages.zip \
 curl -O https://raw.githubusercontent.com/zhouying-s/ai-dev-six-stages/main/skills/ai-dev-six-stages/SKILL.md
 ```
 
-WorkBuddy 用户也可直接导入 Release 中打包好的技能 zip（目录结构与本仓库 `skills/ai-dev-six-stages/` 一致）。
+**方式 4：技能包 zip（可直接导入）**
+
+```bash
+curl -L -o ai-dev-six-stages-skill.zip \
+  https://github.com/zhouying-s/ai-dev-six-stages/releases/download/v1.0.0/ai-dev-six-stages-skill.zip
+```
+
+Release 页面：<https://github.com/zhouying-s/ai-dev-six-stages/releases/tag/v1.0.0>。zip 内即 `ai-dev-six-stages/SKILL.md` 加 `references/`、`assets/`，与本仓库 `skills/ai-dev-six-stages/` 一致，适合 WorkBuddy 等支持 zip 导入的技能加载器。
 
 跨工具 CLI（`vercel-labs/skills`，需 Node.js 22.20+）：
 
